@@ -357,3 +357,17 @@ font-size:18px;
 margin:20px 0;
 
 }
+
+/* Hace que toda la tarjeta sea un enlace */
+
+.producto a{
+
+display:block;
+
+text-decoration:none;
+
+color:inherit;
+
+height:100%;
+
+}
